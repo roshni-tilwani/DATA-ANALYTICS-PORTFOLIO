@@ -2,7 +2,9 @@
 
 An end-to-end analysis of about 99,000 orders from a Brazilian online marketplace, using **SQL, Python and Tableau**. I wanted to understand how sales grew, how well deliveries went, and how delivery affects customer satisfaction.
 
+DASHBOARD-
 
+<img width="1408" height="881" alt="Screenshot 2026-12-03 at 8 23 58 AM" src="https://github.com/user-attachments/assets/9ba7d40c-f0d9-4f76-b27e-d2c7e9ef53b5" />
 
 ---
 
