@@ -4,11 +4,6 @@ What 12,330 online shopping sessions say about impulse, urgency and hesitation.
 
 I wanted to know what a shopper's behaviour tells a marketer. When do people buy, when do they hesitate, and does a special day like Valentine's Day push them to buy faster? I used SQL, Python and Tableau to find out.
 
-**Tableau dashboard:** ADD YOUR TABLEAU PUBLIC LINK HERE
-
-![Overview dashboard]/Users/roshni/Desktop/Screenshot 2026-12-03 at 8.16.09 AM.png
-![Shopper Types dashboard]/Users/roshni/Desktop/Screenshot 2026-12-03 at 8.16.16 AM.png
-
 ## The data
 
 The [Online Shoppers Purchasing Intention Dataset](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset) from the UCI Machine Learning Repository (CC BY 4.0).
