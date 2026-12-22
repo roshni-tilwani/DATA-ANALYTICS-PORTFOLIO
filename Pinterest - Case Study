@@ -1,0 +1,30 @@
+# Pinterest case study: helping users find a saved Pin again
+
+A business analysis case study that turns user feedback into a BRD, functional requirements, user stories and a process map. Practice project, not for a real client.
+
+## The problem
+People with large Pinterest collections often can't find a Pin they saved. They scroll for a long time, then give up or leave the app.
+
+## What I did
+- Surveyed 4 users (8 multiple choice and 2 open questions)
+- Wrote a one-page BRD: problem, objective, scope and success measures
+- Wrote 9 functional requirements and 5 user stories with acceptance criteria
+- Mapped the process today and after the fix
+- Checked requirements for clarity, testability and clashes
+- Added requirements for user training, change management and privacy
+
+## Key findings
+- 4 of 4 users scroll their boards first
+- 2 of 4 have more than 1,000 saved Pins
+- 2 of 4 said word search would help most
+
+*Each next step happens only if the Pin isn't found.*
+
+## Recommended fix
+Keep the search inside saved Pins: search by words or screenshot, sort by date saved, group Pins into sections, and show a clear message when nothing matches.
+
+## Skills shown
+Requirements gathering • BRD and FRD • User stories • Acceptance criteria • Process mapping • Scope control
+
+## Note
+The survey had 4 responses, so the findings show direction, not statistical proof. Targets in the case study are guesses to confirm with stakeholders.
